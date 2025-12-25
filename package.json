@@ -11,7 +11,7 @@
   "dependencies": {
     "@expo/vector-icons": "10.0.0",
     "@firebase/firestore": "^1.7.0",
-    "expo": "35.0.0",
+    "expo": "48.0.0",
     "expo-asset": "7.0.0",
     "expo-cli": "^3.4.1",
     "expo-constants": "7.0.0",
